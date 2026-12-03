@@ -23,7 +23,7 @@ No package install or build command is needed.
 
 ## Before public launch
 
-- Replace the initials in the About section with approved portrait images if available.
-- Add a direct, verified email, WhatsApp, or social profile link.
+- Confirm that `DSCF0323.JPG` is Mitali’s portrait and `IMG_8386.HEIC` is Naincy’s; switch the image paths in `index.html` if they are the other way around.
+- HEIC images do not display in all browsers. Convert `IMG_8386.HEIC` to JPG or WebP and update its `src` in `index.html` for broad browser support.
+- Add a direct, verified email, WhatsApp, or social profile link to the Connect section.
 - Verify all Instagram work links and the linked portfolio.
-- The repository currently contains a HEIC image, but HEIC should be converted to JPEG or WebP before browser use.
