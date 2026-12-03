@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Mitali Rana and Naincy Rahuja help brands plan, shoot, edit and publish social content that gets noticed.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mitali & Naincy — Content that gets you noticed">
+  <meta property="og:description" content="Content strategy, shoots, edits and social publishing for growing brands.">
+  <title>Mitali &amp; Naincy — Content that gets you noticed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#10100f;--surface:#191918;--ink:#f7f5f0;--muted:#b7b4ad;--lime:#c8f169;--pink:#f5a6cf;--line:#34332f;--width:1120px;font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);scroll-behavior:smooth;scroll-padding-top:6rem}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;line-height:1.6;overflow-x:hidden}
+    a{color:inherit}a:focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:4px}
+    .skip{position:absolute;left:1rem;top:-5rem;padding:.7rem 1rem;background:var(--lime);color:#111;z-index:20}.skip:focus{top:1rem}
+    .wrap{width:min(calc(100% - 2.5rem),var(--width));margin-inline:auto}
+    header{border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
+    .brand{text-decoration:none;font-weight:800;letter-spacing:-.04em}.brand span{color:var(--lime)}
+    nav ul{display:flex;list-style:none;padding:0;margin:0;gap:clamp(.8rem,3vw,2rem);font-size:.92rem;font-weight:700}
+    nav a{text-decoration:none;color:var(--muted)}nav a:hover,nav a:focus-visible{color:var(--lime)}
+    .hero{position:relative;padding:clamp(5rem,12vw,9rem) 0 clamp(5rem,10vw,8rem);overflow:hidden}
+    .hero:after{content:'';position:absolute;width:clamp(180px,30vw,360px);aspect-ratio:1;border:1px solid #44413b;border-radius:50%;right:-8%;top:15%;box-shadow:0 0 0 28px #ffffff04,0 0 0 58px #ffffff03;pointer-events:none}
+    .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:var(--lime);font-weight:800}
+    h1,h2,h3,p{margin-top:0}h1{font-size:clamp(3.2rem,10vw,8.2rem);line-height:.98;letter-spacing:-.075em;max-width:950px;margin:1.25rem 0 1.5rem;position:relative;z-index:1}
+    .script{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--pink);font-weight:700;letter-spacing:-.06em}
+    .intro{font-size:clamp(1.05rem,2vw,1.25rem);max-width:590px;color:var(--muted);margin-bottom:2rem}
+    .button{display:inline-flex;align-items:center;gap:.7rem;padding:.9rem 1.3rem;background:var(--lime);color:#151611;border-radius:999px;text-decoration:none;font-weight:800;transition:transform .18s ease,background .18s ease}.button:hover{transform:translateY(-2px);background:#d7ff83}
+    .button span{font-size:1.2em}section{padding:clamp(4rem,9vw,7.5rem) 0;border-top:1px solid var(--line)}
+    .section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.8fr);align-items:end;gap:2rem;margin-bottom:2.5rem}
+    h2{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1;letter-spacing:-.065em;margin-bottom:0}.lead{max-width:470px;color:var(--muted);margin:0}
+    .people,.services,.work{display:grid;gap:1rem}.people{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .person,.service{background:var(--surface);border:1px solid #282825;border-radius:24px;padding:clamp(1.4rem,4vw,2.4rem)}
+    .person-mark{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#171812;font-size:1.2rem;font-weight:800;margin-bottom:2rem}.person:nth-child(2) .person-mark{background:var(--pink)}
+    .role{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);font-weight:800;margin-bottom:.6rem}.person:nth-child(2) .role{color:var(--pink)}
+    h3{font-size:clamp(1.5rem,3vw,2rem);line-height:1.15;letter-spacing:-.04em;margin-bottom:.7rem}.person p:last-child,.service p{color:var(--muted);margin-bottom:0}
+    .services{grid-template-columns:repeat(4,minmax(0,1fr))}.service{min-height:220px}.number{display:block;color:var(--lime);font-size:.8rem;font-weight:800;letter-spacing:.12em;margin-bottom:2rem}
+    .work{grid-template-columns:repeat(4,minmax(0,1fr))}.work a{position:relative;min-height:220px;aspect-ratio:3/4;padding:1.25rem;border-radius:22px;border:1px solid #49433f;background:radial-gradient(ellipse at 75% 20%,#653d59 0,transparent 45%),linear-gradient(155deg,#29251f,#151514 70%);display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;overflow:hidden;transition:transform .18s ease,border-color .18s ease}
+    .work a:nth-child(even){background:radial-gradient(ellipse at 20% 20%,#536b2d 0,transparent 45%),linear-gradient(155deg,#27271e,#151514 70%)}.work a:hover{transform:translateY(-4px);border-color:var(--lime)}.work a:before{content:'↗';position:absolute;right:1.1rem;top:.8rem;font-size:1.6rem;color:var(--lime)}
+    .work strong{font-size:1.25rem}.work span{color:var(--muted);font-size:.9rem}.portfolio-link{color:var(--lime);font-weight:700}
+    .cta{padding:clamp(4rem,9vw,7rem) 0;background:var(--lime);color:#151611;border:0}.cta .eyebrow{color:#39451f}.cta h2{font-size:clamp(2.8rem,8vw,6.5rem);max-width:850px;margin:1rem 0 1.5rem}.cta p{max-width:600px;margin:0;color:#34382b}.cta a{color:#151611;font-weight:800}
+    footer{padding:1.8rem 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;align-items:center;gap:1rem}.foot p{margin:0}
+    @media(max-width:760px){.section-head{grid-template-columns:1fr;gap:1rem}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.work{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:after{right:-30%;top:28%}}
+    @media(max-width:520px){.wrap{width:min(calc(100% - 2rem),var(--width))}.nav{align-items:flex-start;flex-direction:column;justify-content:center;padding:.85rem 0;gap:.5rem}nav ul{gap:1rem;font-size:.82rem;flex-wrap:wrap}.people{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.service{padding:1.2rem;min-height:205px}.work a{min-height:190px;padding:1rem}.foot{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap nav"><a class="brand" href="#top" aria-label="Mitali and Naincy home">M<span>&amp;</span>N</a><nav aria-label="Main navigation"><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#work">Our work</a></li><li><a href="#contact">Connect</a></li></ul></nav></div></header>
+  <main id="main">
+    <section class="hero" id="top" style="border:0"><div class="wrap"><p class="eyebrow">Mitali Rana &amp; Naincy Rahuja · Social content partners</p><h1>Content that gets you <span class="script">noticed.</span></h1><p class="intro">We plan, shoot, edit and publish social content to help more people discover your page—and turn attention into customers.</p><a class="button" href="#work">Explore our work <span aria-hidden="true">↓</span></a></div></section>
+    <section id="about"><div class="wrap"><div class="section-head"><h2>Two minds.<br><span class="script">One story.</span></h2><p class="lead">We’re Mitali and Naincy. We bring design, content and social media together to help brands show up with a clear, consistent point of view.</p></div><div class="people"><article class="person"><div class="person-mark" aria-hidden="true">MR</div><p class="role">Design · Edit · Strategy</p><h3>Mitali Rana</h3><p>Graphic design and thoughtful planning, shaped into content that feels recognisable and made for your brand.</p></article><article class="person"><div class="person-mark" aria-hidden="true">NR</div><p class="role">Social · Content · Modelling</p><h3>Naincy Rahuja</h3><p>Social-first content and on-camera creativity, bringing ideas to life in a way that feels natural and engaging.</p></article></div></div></section>
+    <section id="services"><div class="wrap"><div class="section-head"><h2>From first idea<br>to <span class="script">final post.</span></h2><p class="lead">A hands-on process that keeps your content clear, considered and ready to share.</p></div><div class="services"><article class="service"><span class="number">01 / PLAN</span><h3>Strategy</h3><p>A content plan built around your brand, audience and goals.</p></article><article class="service"><span class="number">02 / CREATE</span><h3>Shoot</h3><p>Photo and video made for your product, space or story.</p></article><article class="service"><span class="number">03 / REFINE</span><h3>Edit</h3><p>Reels and posts with clean design, sharp cuts and a consistent look.</p></article><article class="service"><span class="number">04 / SHARE</span><h3>Publish</h3><p>Posting and scheduling to help your page stay active.</p></article></div></div></section>
+    <section id="work"><div class="wrap"><div class="section-head"><h2>A little of<br><span class="script">what we do.</span></h2><p class="lead">Selected work created for social. Open a post or reel on Instagram to see the original.</p></div><div class="work"><a href="https://www.instagram.com/reel/DZ6jtAuCLtW/" target="_blank" rel="noopener noreferrer"><strong>Reel</strong><span>Watch on Instagram</span></a><a href="https://www.instagram.com/reel/DXgJoxSCFuZ/" target="_blank" rel="noopener noreferrer"><strong>Reel</strong><span>Watch on Instagram</span></a><a href="https://www.instagram.com/reel/DXLnEDbiIN0/" target="_blank" rel="noopener noreferrer"><strong>Reel</strong><span>Watch on Instagram</span></a><a href="https://www.instagram.com/p/DZCD0aZCM1q/" target="_blank" rel="noopener noreferrer"><strong>Post</strong><span>View on Instagram</span></a></div><p class="lead" style="margin-top:1.5rem">See more of Mitali’s work on <a class="portfolio-link" href="https://mitali-rana-iss9.vercel.app/" target="_blank" rel="noopener noreferrer">her portfolio</a>.</p></div></section>
+    <section class="cta" id="contact"><div class="wrap"><p class="eyebrow">Have a project in mind?</p><h2>Let’s make your next post <span class="script">matter.</span></h2><p>Want to work together? Start by exploring our work on Instagram and reach out through the channel you already use to connect with us.</p></div></section>
+  </main>
+  <footer><div class="wrap foot"><p>© <span id="year">2026</span> Mitali Rana &amp; Naincy Rahuja</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
