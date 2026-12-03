@@ -21,9 +21,12 @@ Then visit <http://localhost:8000>.
 
 No package install or build command is needed.
 
-## Before public launch
+## Photo compatibility note
 
-- Confirm that `DSCF0323.JPG` is Mitali’s portrait and `IMG_8386.HEIC` is Naincy’s; switch the image paths in `index.html` if they are the other way around.
-- HEIC images do not display in all browsers. Convert `IMG_8386.HEIC` to JPG or WebP and update its `src` in `index.html` for broad browser support.
+The Mitali portrait is `DSCF0323.JPG`. The Naincy portrait in the repository is `IMG_8386.HEIC`; many browsers do not display HEIC images on websites. If the photo does not appear in your browser, convert it to JPG or WebP, upload the converted file to this repository, and change the Naincy image `src` in `index.html` to that filename. Until then, the page displays a designed initials fallback instead of a broken-image icon.
+
+## Before launch
+
+- Confirm that each portrait is assigned to the correct person and replace either image if needed.
 - Add a direct, verified email, WhatsApp, or social profile link to the Connect section.
 - Verify all Instagram work links and the linked portfolio.
